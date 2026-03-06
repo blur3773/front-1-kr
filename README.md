@@ -2,8 +2,6 @@
 
 Full-stack приложение для управления товарами интернет-магазина с REST API и Swagger документацией.
 
-![Screenshot](screens/photo1.png)
-
 ---
 
 ## 📖 Описание
@@ -71,13 +69,6 @@ npm run dev
 - **Express.js** — веб-фреймворк
 - **Swagger UI** — документация API
 - **nanoid** — генерация уникальных ID
-
----
-
-## 📸 Скриншоты
-
-![Магазин](screens/photo2.png)
-![Товары](screens/photo3.png)
 
 ---
 
